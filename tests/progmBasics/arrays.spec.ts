@@ -15,7 +15,7 @@ test('verify amazon footer links',async({page})=>{
 
         if(linkText?.trim().includes('Your Account')){
             await link.click();
-            await page.waitForLoadState('domcontentloaded');
+            await page.waitForLoadState('domcontentloaded'); 
             break;
         }
 
